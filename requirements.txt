@@ -1,0 +1,11 @@
+# PyTorch with CUDA support (adjust CUDA version for your GPU driver)
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchaudio>=2.0.0
+soundfile>=0.10.0
+numpy<2.0.0,>=1.21.0
+scipy>=1.7.0
+librosa>=0.10.0
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+pydantic>=2.0.0
