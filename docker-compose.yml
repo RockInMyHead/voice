@@ -2,6 +2,13 @@ version: '3.8'
 
 services:
   tts-api:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all  # или 1, 2 и т.д.
+              capabilities: [gpu]
     build: .
     ports:
       - "8000:8000"
